@@ -40,3 +40,6 @@ next-env.d.ts
 .wrangler
 .dev.vars*
 !.dev.vars.example
+
+# next-on-pages build output
+.vercel

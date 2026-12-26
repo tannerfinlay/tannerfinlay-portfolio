@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+::selection {
+  background-color: #47a3f3;
+  color: #fefefe;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}

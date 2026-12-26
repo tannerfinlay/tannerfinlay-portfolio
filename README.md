@@ -1,6 +1,6 @@
 # tannerfinlay.dev
 
-Personal portfolio with my experience, projects, and resume.
+Personal portfolio with my experience and resume.
 
 **Live site:** [tannerfinlay.dev](https://tannerfinlay.dev)
 
@@ -19,12 +19,14 @@ pnpm dev
 
 Open [localhost:3000](http://localhost:3000). The resume link needs the Cloudflare bucket, so it won't work locally.
 
+Format the code with `pnpm format`.
+
 ## Where things are
 
-- `app/about` and `app/work`: pages
-- `app/assets`: experience and project content
-- `app/api/route.ts`: resume download
-- `app/components`: shared UI
+- `src/app`: routes, including the resume download (`api`) and link preview image (`og`)
+- `src/views`: page content
+- `src/components`: shared UI
+- `src/data`: experience content
 
 ## Contact
 
