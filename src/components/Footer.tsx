@@ -3,7 +3,7 @@ const EMAIL = "business@tannerfinlay.dev";
 // The email link shows the address, because mailto links do nothing for
 // visitors who have no mail app set up.
 const FOOTER_LINKS = [
-  { href: `mailto:${EMAIL}`, label: EMAIL },
+  { href: `mailto:${EMAIL}`, label: "email" },
   { href: "https://github.com/tannerfinlay", label: "github", external: true },
   {
     href: "https://www.linkedin.com/in/tannerfinlay/",
