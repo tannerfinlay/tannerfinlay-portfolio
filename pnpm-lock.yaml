@@ -48,6 +48,9 @@ importers:
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
+      vercel:
+        specifier: 47.0.4
+        version: 47.0.4(supports-color@10.2.2)
       wrangler:
         specifier: ^4.131.2
         version: 4.131.2(@cloudflare/workers-types@5.20260914.1)(@types/node@20.11.17)
