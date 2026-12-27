@@ -28,6 +28,16 @@ Format the code with `pnpm format`.
 - `src/components`: shared UI
 - `src/data`: experience content
 
+## Hosting notes
+
+**Prefetch loop (fixed 2026-12-26):** after pinning `vercel` to 47.0.4, every open tab re-requested the navbar pages nonstop and nearly used up Cloudflare's daily request limit. Turning off prefetching stopped it. Until the migration below, keep `prefetch={false}` on every `<Link>`, and check the browser's network tab after changing `next` or `vercel`.
+
+**To do: replace `@cloudflare/next-on-pages`**, which is deprecated.
+
+- OpenNext (`@opennextjs/cloudflare`) is Cloudflare's recommended replacement. An earlier attempt was reverted in `1493c2a`.
+- A static export is simpler, but `/api` (resume), `/og` (preview image) and the `/` redirect would need replacing.
+- Afterwards, remove the `vercel` pin and retest with prefetching on.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/tannerfinlay) | business@tannerfinlay.dev
